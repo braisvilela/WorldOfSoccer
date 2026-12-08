@@ -1,0 +1,2 @@
+# v0.13
+Abra o lobby e clique em Perfis · Times · Rankings · Chat. Contas, times, escudos, convites, fotos e mensagens são persistidos em community-data.json (faça backup). Chat usa atualização manual. As estatísticas são estruturas vazias: ainda não ligadas à simulação. Ranked está bloqueado. A partida continua com arquitetura de anfitrião da v0.12, dois jogadores reais e espectadores limitados. Não há campeonatos ou ligas. Não exponha o servidor diretamente à internet sem HTTPS, proteção contra abuso e revisão de segurança. Licença dos recursos originais não confirmada.

@@ -1,0 +1,6 @@
+WOS Web 0.4 — protótipo
+Offline: abra index.html. Online: instale Node.js, abra terminal nesta pasta, execute npm install e npm start. Abra http://localhost:3000 em dois navegadores ou use o IP local do computador servidor na segunda máquina. Clique Multiplayer nos dois. Uma sala, dois jogadores, goleiros automáticos. A simulação roda no primeiro navegador; Node retransmite estados e comandos. Não é servidor competitivo autoritativo. Não exponha à internet sem segurança adicional.
+WASD/setas mover; Q carrinho; espaço ou mouse esquerdo carregar/soltar chute; E ou mouse direito passe; C cruzamento; R girar câmera; roda zoom; P pausa offline. Tela cheia e som pelos botões.
+Áudios originais extraídos de Assets/Sounds; passe usa kick. Arbitragem básica sem sprite de juiz. Goleiro com alcance vertical reduzido. Testes de lógica anteriores passaram; rede e interface não testadas de ponta a ponta. Licença dos recursos não confirmada.
+
+V0.6: Enter abre chat; /addbot red, /addbot blue, /removebot red, /removebot blue. Maximo 5 bots por equipe. Ambos jogadores podem usar comandos. Placar Red x Blue.
