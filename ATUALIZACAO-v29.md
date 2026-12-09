@@ -1,0 +1,2 @@
+# v0.29
+Menu inicial sem entrada automática; treino com cinco bots adversários. Sala padrão permanente no catálogo do servidor, preenchida ao entrar o anfitrião (a simulação ainda depende dele). Passes com alvo mais afastado das linhas, menor potência aérea e menor preferência por bolas aéreas. Controle por mouse desacelera próximo ao cursor. Troca individual de time com entrada automática pela lateral central e representação simples do vestiário.
