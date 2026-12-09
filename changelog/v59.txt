@@ -1,0 +1,1 @@
+v0.59: salto de goleiro com altura variável, correção do botão de salto mobile, direção pelo joystick e troca de função na tela. Sem teste em aparelho real.
