@@ -1,0 +1,1 @@
+Desarme por chute de adversário, proteção do goleiro, inércia de 180 ms, toque direito 85–135 (75% no ar), voleio forte reservado ao chute normal. Testes de simulação Node.js; sem teste visual ou multiplayer real.

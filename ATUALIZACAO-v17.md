@@ -1,0 +1,1 @@
+v0.17: colisão corporal entre jogadores ativos, raio combinado 16 (10 com goleiro), quatro iterações; portador da bola oferece maior resistência. Carrinhos, quedas e mergulhos ignoram colisão corporal. GK_SPEED 55 -> 59; GK_DIVE permanece 85. Testes automatizados: 60 verificações.
