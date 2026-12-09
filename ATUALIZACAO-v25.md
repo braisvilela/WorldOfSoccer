@@ -1,0 +1,2 @@
+# v0.25 — IA tática
+Utility AI com avaliação a cada 220 ms: drible em oito direções, passe rasteiro, cobertura, cruzamento e chute. Avalia espaço, linha de passe, pressão, progresso e impedimento. Corrida após passe, antecipação aproximada da bola e marcação por função. Carrinho com intervalo de 2,2 s. Física existente preservada. Testes automatizados, sem validação visual ou multiplayer real. Não é garantia de triangulação em todas as situações; parâmetros precisam de ajuste em partidas.

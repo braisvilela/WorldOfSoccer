@@ -1,0 +1,2 @@
+# v0.22
+Laterais manuais, sem bots cobrando. Reversão após 12 s; no treino solo a cobrança permanece disponível ao jogador. Raios: lateral 70, saída 85, demais 45. Lateral elevado (altura inicial 12, ângulo mínimo 30), botão direito disponível ao cobrador. Referência: ns2_source2.rar, gameserver/proseduurit.pas, pallonHeitto e laskePallolleLahtoKulmaHeitto: original força cobrança após 590 ciclos, ângulos 5–30; reversão é regra própria solicitada. Sem teste visual.
