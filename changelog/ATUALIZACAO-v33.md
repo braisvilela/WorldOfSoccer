@@ -1,0 +1,1 @@
+v0.33: preparação de chutes da IA, reação de 180 ms, carga proporcional, limite de potência 400, bloqueio de execução sob carrinho próximo e cancelamento de carga no desarme. Ajustes experimentais para jogadores de linha em jogo aberto.

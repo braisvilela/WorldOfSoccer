@@ -1,0 +1,1 @@
+v0.37: estádio oficial 1200 × 1600, gol 132, bandeiras independentes, colisão varrida e arcos de escanteio. Área de proteção ajustada à textura. Testes automatizados; sem validação visual em navegador.
